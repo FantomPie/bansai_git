@@ -292,24 +292,24 @@
       "title": "Французский гренадёр",
       "role": "SH130_GRENADIER",
       "variant": "Основная версия",
-      "version": "3a4b807280c04127d7b6bf1e929f088d9b618b11c92362106131037fbc95141e",
+      "version": "cfc6f5c64e2e5ecc607ac4a9829598d1a347175202177599b38050ee77c9d676",
       "views": [
         {
           "name": "3D",
-          "url": "/manifest/model/SH130_GRENADIER.glb"
+          "url": "/manifest/model/SH130_GRENADIER.glb?v=cfc6f5c64e2e"
         }
       ],
       "modelAsset": {
-        "url": "https://github.com/FantomPie/bansai_git/releases/download/manifest-3d-review-20261114/SH130_GRENADIER.glb",
-        "sha256": "3a4b807280c04127d7b6bf1e929f088d9b618b11c92362106131037fbc95141e",
-        "size": 11817884
+        "url": "https://github.com/FantomPie/bansai_git/releases/download/manifest-sh130-grenadier-20261201/VESTIBUL_MANIFEST_SH130_3D_v002.glb",
+        "sha256": "cfc6f5c64e2e5ecc607ac4a9829598d1a347175202177599b38050ee77c9d676",
+        "size": 3597392
       },
       "fbxAsset": {
-        "url": "https://github.com/FantomPie/bansai_git/releases/download/manifest-fbx-20261119/SH130_Grenadier.fbx",
-        "filename": "SH130_Grenadier.fbx",
-        "sha256": "ccad65956b574ab7bcd38579521b557b8d907462eac44e97fbc7b0f11fbf21fa",
-        "size": 11190732,
-        "sourceSha256": "3a4b807280c04127d7b6bf1e929f088d9b618b11c92362106131037fbc95141e"
+        "url": "https://github.com/FantomPie/bansai_git/releases/download/manifest-sh130-grenadier-20261201/VESTIBUL_MANIFEST_SH130_3D_v002.fbx",
+        "filename": "VESTIBUL_MANIFEST_SH130_3D_v002.fbx",
+        "sha256": "967c3663e061f7e4bc157916d8924c6b6ad1923899015a6fe5bb2f7d92d57c16",
+        "size": 3308012,
+        "sourceSha256": "cfc6f5c64e2e5ecc607ac4a9829598d1a347175202177599b38050ee77c9d676"
       }
     },
     {
